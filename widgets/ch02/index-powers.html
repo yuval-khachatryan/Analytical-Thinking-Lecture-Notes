@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>מעריך קבוע וחציית סף</title><link rel="stylesheet" href="limit-activities.css">
+<style>.formula{text-align:center;margin:.5rem}.read .m{margin:.2rem}output{min-width:3rem}.key-blue{color:#2563a6}.key-red{color:#b72e46}.behavior{min-height:3em;margin:.6rem 0}.controls output{padding:.15rem}.controls label{max-width:100%}</style></head>
+<body><div class="w">
+<p class="formula"><span class="m" id="formula"></span></p>
+<div class="controls">
+<label>המעריך <span class="m">p</span><input id="p" type="range" min="1" max="6" step="1" value="1" aria-label="המעריך p"><output id="p-value" class="m" for="p"></output></label>
+<label>הסף <span class="m">M</span><input id="threshold" type="range" min="1" max="16" step="1" value="8" aria-label="הסף M"><output id="threshold-value" class="m" for="threshold"></output></label>
+</div>
+<p id="behavior" class="behavior" aria-live="polite"></p>
+<p class="legend"><span class="key-blue">● כחול: מעל הסף</span> · <span class="key-red">● אדום: לא מעל הסף</span></p>
+<svg id="plot" role="img" aria-label="איברי הסדרה n בחזקת p ביחס לסף M"></svg>
+<div id="read" class="read" aria-live="polite"></div>
+<p class="caption">הצירים קבועים בזמן שינוי הסף. שינוי המעריך מתאים את הגובה ואת טווח הספים. חצים מסמנים איברים שמחוץ לגובה המוצג; הם אינם איברים באותו גובה.</p>
+<p class="caption">מוצג קטע סופי; ההסבר מתייחס גם להמשך הסדרה.</p>
+</div><script src="../shared/autosize.js"></script><script src="limit-activities.js"></script><script src="infinite-powers.js"></script></body></html>
